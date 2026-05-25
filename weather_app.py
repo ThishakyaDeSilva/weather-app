@@ -1,6 +1,7 @@
 """
 Enhanced Sri Lanka Weather Data Explorer
 Main application with top navigation
+Some random text
 """
 
 import streamlit as st
